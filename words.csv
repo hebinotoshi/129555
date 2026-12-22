@@ -1,0 +1,111 @@
+﻿lesson,group,word,meaning
+1,生活で使う語,aisle,(列車などの)通路
+1,生活で使う語,closet,クローゼット
+1,生活で使う語,clothes,服
+1,生活で使う語,furniture,家具
+1,生活で使う語,journey,旅行
+1,生活で使う語,traffic,交通
+1,人を表す語,audience,聴衆
+1,人を表す語,employee,従業員
+1,人を表す語,owner,所有者
+1,人を表す語,politician,政治家
+1,人を表す語,president,社長
+1,人を表す語,tourist,観光客
+1,性質や状態を表す語,beauty,美
+1,性質や状態を表す語,courage,勇気
+1,性質や状態を表す語,danger,危険
+1,性質や状態を表す語,security,安全
+1,性質や状態を表す語,sense,感覚
+1,性質や状態を表す語,silence,静けさ
+1,論文・議論で使われる語,activity,活動
+1,論文・議論で使われる語,condition,条件
+1,論文・議論で使われる語,detail(s),詳細
+1,論文・議論で使われる語,purpose,目的
+1,論文・議論で使われる語,theme,テーマ
+1,論文・議論で使われる語,result,結果 (⇔ cause 原因)
+1,人生・人間関係で使われる語,attitude,態度
+1,人生・人間関係で使われる語,experience,経験
+1,人生・人間関係で使われる語,generation,世代
+1,人生・人間関係で使われる語,pressure,圧力
+1,人生・人間関係で使われる語,success,成功
+1,人生・人間関係で使われる語,tradition,伝統
+1,名詞の語尾 -ion/-tion,decision,決定 (動 decide)
+1,名詞の語尾 -ion/-tion,reservation,予約 (動 reserve)
+1,名詞の語尾 -ion/-tion,suggestion,提案 (動 suggest)
+1,名詞の語尾 -ment,argument,議論 (動 argue)
+1,名詞の語尾 -ment,payment,支払い (動 pay)
+1,その他の名詞形,choice,選択 (動 choose)
+1,その他の名詞形,freedom,自由 (形 free)
+1,その他の名詞形,knowledge,知識 (動 know)
+2,可算・不可算名詞,many,たくさんの(数)
+2,可算・不可算名詞,much,たくさんの(量)
+2,可算・不可算名詞,a few,少しの(数)
+2,可算・不可算名詞,a little,少しの(量)
+2,可算・不可算名詞,few,ほとんど〜ない(数)
+2,可算・不可算名詞,little,ほとんど〜ない(量)
+2,不定代名詞,another,別の1つ
+2,不定代名詞,one,1つ
+2,不定代名詞,the other,残りの1つ
+2,不定代名詞,the others,残りすべて
+2,不定代名詞,others,他の人・もの
+2,不定代名詞,some,いくつか(肯定文)
+2,不定代名詞,any,1つも〜ない(否定文)
+2,both / either / neither,both,両方
+2,both / either / neither,either,どちらか
+2,both / either / neither,neither,どちらも〜ない
+3,自動詞,rise,上がる (rose-risen)
+3,自動詞,lie,"横たわる (lay-lain, lying)"
+3,自動詞,graduate,卒業する (from ~)
+3,自動詞,apologize,謝る (to ~)
+3,他動詞,raise,~を上げる (raised)
+3,他動詞,lay,~を置く (laid)
+3,他動詞,attend,~に出席する
+3,他動詞,discuss,~について議論する
+3,他動詞,marry,~と結婚する
+3,他動詞,approach,~に近づく
+3,他動詞,enter,~に入る
+3,他動詞,resemble,~に似ている
+3,使い分けに注意,contain,(全体として)~を含む
+3,使い分けに注意,include,(一部に)~を含む
+3,使い分けに注意,recognize,(覚えのある人・もの)がわかる
+3,使い分けに注意,notice,(目や耳で)~に気づく
+3,使い分けに注意,bite,~にかみつく
+3,使い分けに注意,chew,~をよくかむ
+3,使い分けに注意,mend,(衣類など)を修繕する
+3,使い分けに注意,fix,(機械など)を修理する [repair]
+3,使い分けに注意,memorize,(学んで)~を記憶する
+3,使い分けに注意,remember,~を覚えている
+3,使い分けに注意,punish,~を罰する
+3,使い分けに注意,scold,~を叱る
+4,名詞との組み合わせ,gain,gain weight 体重が増える
+4,名詞との組み合わせ,lose,lose weight 体重が減る
+4,名詞との組み合わせ,accomplish,accomplish one’s goal 目標を達成する
+4,名詞との組み合わせ,achieve,= accomplish
+4,名詞との組み合わせ,climb,climb a hill 丘を登る
+4,名詞との組み合わせ,feed,feed the animals えさをやる
+4,名詞との組み合わせ,solve,solve a problem 問題を解決する
+4,名詞との組み合わせ,breathe,breathe fresh air 新鮮な空気を吸う
+4,名詞との組み合わせ,earn,earn money お金を稼ぐ
+4,名詞との組み合わせ,publish,publish a novel 小説を出版する
+4,受け身で使う動詞,disappoint,がっかりさせる → be disappointed at
+4,受け身で使う動詞,fill,満たす → be filled with
+4,受け身で使う動詞,impress,感動させる → be impressed with
+4,受け身で使う動詞,injure,傷つける → be injured in
+4,受け身で使う動詞,surprise,驚かせる → be surprised at
+4,受け身で使う動詞,surround,囲む → be surrounded by
+4,反意語,increase,増える ⇔ decrease
+4,反意語,decrease,減る
+4,反意語,melt,溶ける ⇔ freeze
+4,反意語,freeze,凍る
+4,反意語,float,浮く ⇔ sink
+4,反意語,sink,沈む
+4,反意語,succeed,成功する ⇔ fail
+4,反意語,fail,失敗する
+4,同意語,choose,選ぶ ≒ select
+4,同意語,select,選ぶ
+4,同意語,provide,供給する ≒ supply
+4,同意語,supply,供給する
+4,同意語,harm,損害を与える ≒ damage
+4,同意語,damage,損害を与える
+4,同意語,propose,提案する ≒ suggest
+4,同意語,suggest,提案する
